@@ -1,15 +1,15 @@
 {
   "hero": {
-    "etiqueta": "RÍO BUENO • LA UNIÓN • CUENCA DEL LAGO RANCO",
-    "titulo": "Parcelas Urbanizadas en el Sur con Convenio Hipotecario",
+    "etiqueta": "RÍO BUENO • CUENCA DEL LAGO RANCO",
+    "titulo": "Parcelas Urbanizadas en la Región de los Ríos con Convenio Hipotecario",
     "subtitulo": "Ecoparcelas agrícolas de 5.000 m² autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.",
     "imagen": "img/hero.jpg"
   },
   "proyectos": [
     {
       "imagen": "img/proyecto1.jpg",
-      "badge": "DESDE $32.000.000 • ENTREGA INMEDIATA",
-      "categoria": "🌿 Champel • Río Bueno / La Unión",
+      "badge": "DESDE $36.000.000 • ENTREGA INMEDIATA",
+      "categoria": "🌿 Champel • 8km de Río Bueno",
       "titulo": "Jardines de Champel & Alto Champel",
       "descripcion": "Parcelación consolidada con luz instalada, agua potable con medidor (APR), caminos de 10-12 m, parque nativo de 9 ha y opciones con mirador al Río Bueno desde 1.300 UF.",
       "ticket1": "Luz instalada y agua potable con medidor (APR)",
@@ -28,13 +28,13 @@
     },
     {
       "imagen": "img/proyecto3.jpg",
-      "badge": "EXPO TERRENOS YAPO.CL",
-      "categoria": "🤝 Respaldo y Acompañamiento",
-      "titulo": "Asesoría Directa y Post-Venta Real",
-      "descripcion": "Presencia en Expo Terrenos Yapo.cl y sala de ventas permanente en Champel. Acompañamiento legal completo desde la reserva hasta tu escritura en mano.",
-      "ticket1": "Presencia destacada en Expo Terrenos Yapo.cl",
-      "ticket2": "Sala de ventas permanente en Champel",
-      "ticket3": "Acompañamiento legal hasta escritura en mano"
+      "badge": "GESTIÓN HIPOTECARIA",
+      "categoria": "🤝 Convenio con BancoEstado",
+      "titulo": "Asesoría Directa y Acompañamiento Post-Venta ",
+      "descripcion": "Sabemos que muchas veces la gestión de un crédito hipotecario no es simple y nosotros hemos gestionado el trámite de más de 75 créditos con diferentes entidades financieras. \nLos estudios de títulos están aprobados. Acompañamiento completo desde la reserva hasta inscripción en el Conservador de Bienes Raíces.",
+      "ticket1": "Ahorro previo de $10.000.000 y renta de líquida de $1.000.000",
+      "ticket2": "Gestión remota y firma de escritura en La Unión, Osorno, Santiago y Viña del Mar",
+      "ticket3": "Acompañamiento en cada una de las "
     }
   ],
   "masterplan": {
@@ -54,7 +54,7 @@
     {
       "icono": "🏦",
       "pregunta": "¿Puedo comprar con crédito hipotecario?",
-      "respuesta": "Sí, tenemos alianza con BancoEstado (Río Bueno y La Unión) y Banco BCI. Con ahorro desde $10.000.000, 1 año de antigüedad laboral y renta líquida sobre $1.500.000, accedes a dividendos referenciales desde $250.000."
+      "respuesta": "Sí, tenemos alianza con BancoEstado (Río Bueno y La Unión). Con ahorro desde $10.000.000, 1 año de antigüedad laboral y renta líquida sobre $1.000.000, accedes a dividendos referenciales desde $250.000."
     },
     {
       "icono": "⚡",
