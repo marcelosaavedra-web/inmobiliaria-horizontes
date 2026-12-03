@@ -4,7 +4,7 @@ media:
 
 content:
   - name: contenido
-    label: Editar Textos, Fotos y Recorridos 360°
+    label: Editar Textos, Fotos, Tickets y Preguntas Frecuentes
     type: file
     path: datos.json
     fields:
@@ -26,7 +26,7 @@ content:
             type: image
 
       - name: proyectos
-        label: 2. Tarjetas de Proyectos (3 Tarjetas)
+        label: 2. Tarjetas de Proyectos (Fotos, Textos y Listado con Check ✔)
         type: object
         list: true
         fields:
@@ -45,6 +45,15 @@ content:
           - name: descripcion
             label: Descripción del Proyecto
             type: text
+          - name: ticket1
+            label: Ítem con Check ✔ #1
+            type: string
+          - name: ticket2
+            label: Ítem con Check ✔ #2
+            type: string
+          - name: ticket3
+            label: Ítem con Check ✔ #3
+            type: string
 
       - name: masterplan
         label: 3. Recorridos Virtuales Masterplan 360°
@@ -83,8 +92,23 @@ content:
             label: Texto de Prensa
             type: text
 
+      - name: faqs
+        label: 5. Preguntas Frecuentes Desplegables (3 Botones)
+        type: object
+        list: true
+        fields:
+          - name: icono
+            label: Ícono (Emoji)
+            type: string
+          - name: pregunta
+            label: Pregunta del Botón
+            type: string
+          - name: respuesta
+            label: Respuesta Desplegable
+            type: text
+
       - name: contacto
-        label: 5. Datos de Contacto
+        label: 6. Datos de Contacto
         type: object
         fields:
           - name: direccion
