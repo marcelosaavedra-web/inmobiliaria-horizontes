@@ -1,30 +1,30 @@
 {
   "hero": {
-    "etiqueta": "RÍO BUENO • LA UNIÓN • CUENCA DEL LAGO RANCO",
-    "titulo": "Parcelas Urbanizadas en el Sur con Convenio Hipotecario",
+    "etiqueta": "RÍO BUENO • CUENCA DEL LAGO RANCO",
+    "titulo": "Parcelas Urbanizadas en la Región de los Ríos con Convenio Hipotecario",
     "subtitulo": "Ecoparcelas agrícolas de 5.000 m² autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.",
     "imagen": "img/hero.jpg"
   },
   "proyectos": [
     {
       "imagen": "img/proyecto1.jpg",
-      "badge": "DESDE $32.000.000 • ENTREGA INMEDIATA",
-      "categoria": "🌿 Champel • Río Bueno / La Unión",
+      "badge": "DESDE $36.000.000 • ENTREGA INMEDIATA",
+      "categoria": "🌿 Champel • 8km Río Bueno ",
       "titulo": "Jardines de Champel & Alto Champel",
-      "descripcion": "Parcelación consolidada con luz instalada, agua potable con medidor (APR), caminos de 10-12 m, parque nativo de 9 ha y opciones con mirador al Río Bueno desde 1.300 UF."
+      "descripcion": "Proyecto consolidada con postación de luz instalada, agua potable con medidor (APR), caminos de 10-12 m, parque nativo de 9 ha y opciones con mirador al Río Bueno desde 1.300 UF. Retiro semanal de desechos por la municipalidad y estudio de títulos aprobado por bancos."
     },
     {
       "imagen": "img/proyecto2.jpg",
       "badge": "COMUNIDAD CONSOLIDADA",
       "categoria": "🏡 Propietarios Reales",
       "titulo": "Nuestros Propietarios Ya Viven Aquí",
-      "descripcion": "Familias reales construyendo sus hogares con retiro semanal de desechos por la I. Municipalidad de La Unión y estudio de títulos aprobado por bancos."
+      "descripcion": "Familias construyendo sus hogares con "
     },
     {
       "imagen": "img/proyecto3.jpg",
       "badge": "EXPO TERRENOS YAPO.CL",
       "categoria": "🤝 Respaldo y Acompañamiento",
-      "titulo": "Asesoría Directa y Post-Venta Real",
+      "titulo": "Asesoría Directa y Acompañamiento Post-Venta",
       "descripcion": "Presencia en Expo Terrenos Yapo.cl y sala de ventas permanente en Champel. Acompañamiento legal completo desde la reserva hasta tu escritura en mano."
     }
   ],
@@ -42,7 +42,7 @@
     "descripcion": "Destacados por diario La Hora, Horizontes Inmobiliaria —liderada por Berta Rivera— se diferencia en el sur con proyectos urbanizados, seguros y conectados."
   },
   "contacto": {
-    "direccion": "Champel, Río Bueno / La Unión, Región de Los Ríos, Chile",
+    "direccion": "Champel, La Unión, Región de Los Ríos, Chile",
     "telefono": "+56 9 6296 9714",
     "email": "altochampel@gmail.com",
     "instagram": "@inmobiliariahorizontescl"
