@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "etiqueta": "RÍO BUENO • LA UNIÓN • CUENCA DEL LAGO RANCO",
+    "titulo": "Parcelas Urbanizadas en el Sur con Convenio Hipotecario",
+    "subtitulo": "Ecoparcelas agrícolas de 5.000 m² autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.",
+    "imagen": "img/hero.jpg"
+  },
+  "proyectos": [
+    {
+      "imagen": "img/proyecto1.jpg",
+      "badge": "DESDE $32.000.000 • ENTREGA INMEDIATA",
+      "categoria": "🌿 Champel • Río Bueno / La Unión",
+      "titulo": "Jardines de Champel & Alto Champel",
+      "descripcion": "Parcelación consolidada con luz instalada, agua potable con medidor (APR), caminos de 10-12 m, parque nativo de 9 ha y opciones con mirador al Río Bueno desde 1.300 UF."
+    },
+    {
+      "imagen": "img/proyecto2.jpg",
+      "badge": "COMUNIDAD CONSOLIDADA",
+      "categoria": "🏡 Propietarios Reales",
+      "titulo": "Nuestros Propietarios Ya Viven Aquí",
+      "descripcion": "Familias reales construyendo sus hogares con retiro semanal de desechos por la I. Municipalidad de La Unión y estudio de títulos aprobado por bancos."
+    },
+    {
+      "imagen": "img/proyecto3.jpg",
+      "badge": "EXPO TERRENOS YAPO.CL",
+      "categoria": "🤝 Respaldo y Acompañamiento",
+      "titulo": "Asesoría Directa y Post-Venta Real",
+      "descripcion": "Presencia en Expo Terrenos Yapo.cl y sala de ventas permanente en Champel. Acompañamiento legal completo desde la reserva hasta tu escritura en mano."
+    }
+  ],
+  "masterplan": {
+    "titulo": "Explora Nuestros Proyectos en Vista 360°",
+    "subtitulo": "Selecciona un proyecto para recorrer sus parcelas disponibles, caminos interiores, miradores y entorno natural en tiempo real.",
+    "url_etapa1": "https://virtualplan360.cl",
+    "url_etapa2": "https://virtualplan360.cl",
+    "url_alto_champel": "https://virtualplan360.cl"
+  },
+  "prensa": {
+    "imagen": "img/prensa-lahora.jpg",
+    "etiqueta": "DESTACADOS EN PRENSA • DIARIO LA HORA",
+    "titulo": "Liderazgo y Urbanización de Alto Estándar",
+    "descripcion": "Destacados por diario La Hora, Horizontes Inmobiliaria —liderada por Berta Rivera— se diferencia en el sur con proyectos urbanizados, seguros y conectados."
+  },
+  "contacto": {
+    "direccion": "Champel, Río Bueno / La Unión, Región de Los Ríos, Chile",
+    "telefono": "+56 9 6296 9714",
+    "email": "altochampel@gmail.com",
+    "instagram": "@inmobiliariahorizontescl"
+  }
+}

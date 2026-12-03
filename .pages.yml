@@ -1,0 +1,101 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: contenido
+    label: Editar Textos, Fotos y Recorridos 360°
+    type: file
+    path: datos.json
+    fields:
+      - name: hero
+        label: 1. Portada Principal (Inicio)
+        type: object
+        fields:
+          - name: etiqueta
+            label: Etiqueta Superior
+            type: string
+          - name: titulo
+            label: Título Principal
+            type: string
+          - name: subtitulo
+            label: Subtítulo / Bajada
+            type: text
+          - name: imagen
+            label: Foto de Portada
+            type: image
+
+      - name: proyectos
+        label: 2. Tarjetas de Proyectos (3 Tarjetas)
+        type: object
+        list: true
+        fields:
+          - name: imagen
+            label: Foto del Proyecto
+            type: image
+          - name: badge
+            label: Cinta Superior (Precio / Etiqueta)
+            type: string
+          - name: categoria
+            label: Ubicación o Categoría
+            type: string
+          - name: titulo
+            label: Título de la Tarjeta
+            type: string
+          - name: descripcion
+            label: Descripción del Proyecto
+            type: text
+
+      - name: masterplan
+        label: 3. Recorridos Virtuales Masterplan 360°
+        type: object
+        fields:
+          - name: titulo
+            label: Título de la Sección 360°
+            type: string
+          - name: subtitulo
+            label: Subtítulo
+            type: text
+          - name: url_etapa1
+            label: Link 360° — Jardines de Champel Etapa 1
+            type: string
+          - name: url_etapa2
+            label: Link 360° — Jardines de Champel Etapa 2
+            type: string
+          - name: url_alto_champel
+            label: Link 360° — Condominio Alto Champel
+            type: string
+
+      - name: prensa
+        label: 4. Sección Prensa (Diario La Hora)
+        type: object
+        fields:
+          - name: imagen
+            label: Imagen de Prensa / Destacado
+            type: image
+          - name: etiqueta
+            label: Etiqueta Superior
+            type: string
+          - name: titulo
+            label: Título de Prensa
+            type: string
+          - name: descripcion
+            label: Texto de Prensa
+            type: text
+
+      - name: contacto
+        label: 5. Datos de Contacto
+        type: object
+        fields:
+          - name: direccion
+            label: Dirección
+            type: string
+          - name: telefono
+            label: Teléfono / WhatsApp
+            type: string
+          - name: email
+            label: Correo Electrónico
+            type: string
+          - name: instagram
+            label: Usuario Instagram
+            type: string
