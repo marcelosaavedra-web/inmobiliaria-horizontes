@@ -503,5 +503,100 @@
   </footer>
 
   <script src="js/main.js"></script>
+    <script>
+    fetch('datos.json?v=' + Date.now())
+      .then(function(res) { return res.ok ? res.json() : null; })
+      .then(function(data) {
+        if (!data) return;
+
+        // 1. Hero
+        if (data.hero) {
+          var heroImg = document.querySelector('.hero-img');
+          if (heroImg && data.hero.imagen) heroImg.src = data.hero.imagen;
+          var heroTag = document.querySelector('.hero-tag');
+          if (heroTag && data.hero.etiqueta) {
+            var svg = heroTag.querySelector('svg');
+            heroTag.textContent = ' ' + data.hero.etiqueta;
+            if (svg) heroTag.prepend(svg);
+          }
+          var heroTitle = document.querySelector('.hero-title');
+          if (heroTitle && data.hero.titulo) heroTitle.textContent = data.hero.titulo;
+          var heroSub = document.querySelector('.hero-subtitle');
+          if (heroSub && data.hero.subtitulo) heroSub.textContent = data.hero.subtitulo;
+        }
+
+        // 2. Proyectos (3 Tarjetas + Tickets ✔)
+        if (Array.isArray(data.proyectos)) {
+          var cards = document.querySelectorAll('#proyectos .solution-card');
+          data.proyectos.forEach(function(proj, i) {
+            if (!cards[i]) return;
+            var img = cards[i].querySelector('.card-img-wrap img');
+            if (img && proj.imagen) img.src = proj.imagen;
+            var badge = cards[i].querySelector('.card-badge');
+            if (badge && proj.badge) badge.textContent = proj.badge;
+            var cat = cards[i].querySelector('.card-category');
+            if (cat && proj.categoria) cat.textContent = proj.categoria;
+            var tit = cards[i].querySelector('.card-title');
+            if (tit && proj.titulo) tit.textContent = proj.titulo;
+            var desc = cards[i].querySelector('.card-desc');
+            if (desc && proj.descripcion) desc.textContent = proj.descripcion;
+            var feats = cards[i].querySelectorAll('.card-features li');
+            var tickets = [proj.ticket1, proj.ticket2, proj.ticket3];
+            feats.forEach(function(li, idx) {
+              if (tickets[idx]) li.textContent = '✔ ' + tickets[idx];
+            });
+          });
+        }
+
+        // 3. Masterplan 360°
+        if (data.masterplan) {
+          var mpTit = document.querySelector('#masterplan-360 .section-title');
+          if (mpTit && data.masterplan.titulo) mpTit.textContent = data.masterplan.titulo;
+          var mpSub = document.querySelector('#masterplan-360 .section-subtitle');
+          if (mpSub && data.masterplan.subtitulo) mpSub.textContent = data.masterplan.subtitulo;
+          var tabs = document.querySelectorAll('#masterplan-360 .masterplan-tab');
+          var urls = [data.masterplan.url_etapa1, data.masterplan.url_etapa2, data.masterplan.url_alto_champel];
+          tabs.forEach(function(tab, idx) {
+            if (urls[idx]) tab.setAttribute('data-src', urls[idx]);
+          });
+          var activeTab = document.querySelector('#masterplan-360 .masterplan-tab.active');
+          var visor = document.getElementById('visor-360');
+          var fsBtn = document.getElementById('masterplan-fullscreen-btn');
+          if (activeTab && visor) {
+            var activeUrl = activeTab.getAttribute('data-src');
+            visor.src = activeUrl;
+            if (fsBtn) fsBtn.href = activeUrl;
+          }
+        }
+
+        // 4. Prensa
+        if (data.prensa) {
+          var prImg = document.querySelector('#prensa .press-frame img');
+          if (prImg && data.prensa.imagen) prImg.src = data.prensa.imagen;
+          var prTag = document.querySelector('#prensa .section-eyebrow');
+          if (prTag && data.prensa.etiqueta) prTag.textContent = data.prensa.etiqueta;
+          var prTit = document.querySelector('#prensa .section-title');
+          if (prTit && data.prensa.titulo) prTit.textContent = data.prensa.titulo;
+          var prDesc = document.querySelector('#prensa .press-intro');
+          if (prDesc && data.prensa.descripcion) prDesc.textContent = data.prensa.descripcion;
+        }
+
+        // 5. Preguntas Frecuentes (3 Botones)
+        if (Array.isArray(data.faqs)) {
+          var faqItems = document.querySelectorAll('#prensa .faq-item');
+          data.faqs.forEach(function(faq, i) {
+            if (!faqItems[i]) return;
+            var iconSpan = faqItems[i].querySelector('.faq-icon');
+            if (iconSpan && faq.icono) iconSpan.textContent = faq.icono;
+            var sumSpans = faqItems[i].querySelectorAll('summary span');
+            if (sumSpans[1] && faq.pregunta) sumSpans[1].textContent = faq.pregunta;
+            var bodyP = faqItems[i].querySelector('.faq-body p');
+            if (bodyP && faq.respuesta) bodyP.textContent = faq.respuesta;
+          });
+        }
+      })
+      .catch(function() {});
+  </script>
+
 </body>
 </html>
