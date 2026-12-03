@@ -1,31 +1,40 @@
 {
   "hero": {
-    "etiqueta": "RÍO BUENO • CUENCA DEL LAGO RANCO",
-    "titulo": "Parcelas Urbanizadas en la Región de los Ríos con Convenio Hipotecario",
+    "etiqueta": "RÍO BUENO • LA UNIÓN • CUENCA DEL LAGO RANCO",
+    "titulo": "Parcelas Urbanizadas en el Sur con Convenio Hipotecario",
     "subtitulo": "Ecoparcelas agrícolas de 5.000 m² autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.",
     "imagen": "img/hero.jpg"
   },
   "proyectos": [
     {
       "imagen": "img/proyecto1.jpg",
-      "badge": "DESDE $36.000.000 • ENTREGA INMEDIATA",
-      "categoria": "🌿 Champel • 8km Río Bueno ",
+      "badge": "DESDE $32.000.000 • ENTREGA INMEDIATA",
+      "categoria": "🌿 Champel • Río Bueno / La Unión",
       "titulo": "Jardines de Champel & Alto Champel",
-      "descripcion": "Proyecto consolidada con resolución sanitaria, medidor de agua instalado y red de grifos para bomberos, postación de luz instalada frente a su parcela, recolección de basura municipal, caminos compactados de 10 y 12 m y un portón automatizado con cámaras de seguridad."
+      "descripcion": "Parcelación consolidada con luz instalada, agua potable con medidor (APR), caminos de 10-12 m, parque nativo de 9 ha y opciones con mirador al Río Bueno desde 1.300 UF.",
+      "ticket1": "Luz instalada y agua potable con medidor (APR)",
+      "ticket2": "Caminos de 10-12 m y parque nativo de 9 ha",
+      "ticket3": "Opciones con mirador al Río Bueno desde 1.300 UF"
     },
     {
       "imagen": "img/proyecto2.jpg",
       "badge": "COMUNIDAD CONSOLIDADA",
       "categoria": "🏡 Propietarios Reales",
       "titulo": "Nuestros Propietarios Ya Viven Aquí",
-      "descripcion": "Familias construyendo sus hogares con "
+      "descripcion": "Familias reales construyendo sus hogares con retiro semanal de desechos por la I. Municipalidad de La Unión y estudio de títulos aprobado por bancos.",
+      "ticket1": "Familias reales ya construyendo sus hogares",
+      "ticket2": "Retiro semanal de desechos (I. Mun. de La Unión)",
+      "ticket3": "Estudio de títulos aprobado por bancos"
     },
     {
       "imagen": "img/proyecto3.jpg",
-      "badge": "GESTIÓN HIPOTECARIA",
+      "badge": "EXPO TERRENOS YAPO.CL",
       "categoria": "🤝 Respaldo y Acompañamiento",
-      "titulo": "Asesoría Directa y Acompañamiento Post-Venta",
-      "descripcion": "Sabemos que muchas veces estos procesos de gestión y evaluación de un crédito hipotecario no son simples. Nosotros hemos gestionado el trámite de más de 75 créditos con diferentes entidades financieras. \nLos estudios de títulos están aprobados. Acompañamiento completo desde la reserva hasta la inscripción en el Conservador de Bienes Raíces."
+      "titulo": "Asesoría Directa y Post-Venta Real",
+      "descripcion": "Presencia en Expo Terrenos Yapo.cl y sala de ventas permanente en Champel. Acompañamiento legal completo desde la reserva hasta tu escritura en mano.",
+      "ticket1": "Presencia destacada en Expo Terrenos Yapo.cl",
+      "ticket2": "Sala de ventas permanente en Champel",
+      "ticket3": "Acompañamiento legal hasta escritura en mano"
     }
   ],
   "masterplan": {
@@ -41,8 +50,25 @@
     "titulo": "Liderazgo y Urbanización de Alto Estándar",
     "descripcion": "Destacados por diario La Hora, Horizontes Inmobiliaria —liderada por Berta Rivera— se diferencia en el sur con proyectos urbanizados, seguros y conectados."
   },
+  "faqs": [
+    {
+      "icono": "🏦",
+      "pregunta": "¿Puedo comprar con crédito hipotecario?",
+      "respuesta": "Sí, tenemos alianza con BancoEstado (Río Bueno y La Unión) y Banco BCI. Con ahorro desde $10.000.000, 1 año de antigüedad laboral y renta líquida sobre $1.500.000, accedes a dividendos referenciales desde $250.000."
+    },
+    {
+      "icono": "⚡",
+      "pregunta": "¿Qué incluye la urbanización de las parcelas?",
+      "respuesta": "Rol propio inscrito en SAG listo para escriturar, luz instalada frente a cada parcela, agua potable con resolución sanitaria y red contra incendios operativa."
+    },
+    {
+      "icono": "📍",
+      "pregunta": "¿Cómo agendo visita a terreno o videollamada?",
+      "respuesta": "Coordinamos visita presencial en Champel (a 8 km de Río Bueno) o recorrido guiado por videollamada directo con nuestro equipo."
+    }
+  ],
   "contacto": {
-    "direccion": "Champel, La Unión, Región de Los Ríos, Chile",
+    "direccion": "Champel, Río Bueno / La Unión, Región de Los Ríos, Chile",
     "telefono": "+56 9 6296 9714",
     "email": "altochampel@gmail.com",
     "instagram": "@inmobiliariahorizontescl"
