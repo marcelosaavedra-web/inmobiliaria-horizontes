@@ -40,9 +40,9 @@
   "masterplan": {
     "titulo": "Explora Nuestros Proyectos en Vista 360°",
     "subtitulo": "Selecciona un proyecto para recorrer sus parcelas disponibles, caminos interiores, miradores y entorno natural en tiempo real.",
-    "url_etapa1": "https://virtualplan360.cl",
-    "url_etapa2": "https://virtualplan360.cl",
-    "url_alto_champel": "https://virtualplan360.cl"
+    "url_etapa1": "https://www.virtualplan360.cl/masterplan/jardines_champel/index.html",
+    "url_etapa2": "https://www.virtualplan360.cl/masterplan/jardines2/index.html",
+    "url_alto_champel": "https://www.virtualplan360.cl/masterplan/achampel/index.html"
   },
   "prensa": {
     "imagen": "img/prensa-lahora.jpg",
@@ -59,12 +59,12 @@
     {
       "icono": "⚡",
       "pregunta": "¿Qué incluye la urbanización de las parcelas?",
-      "respuesta": "Rol propio inscrito en SAG listo para escriturar, luz instalada frente a cada parcela, agua potable con resolución sanitaria y red contra incendios operativa."
+      "respuesta": "Rol propio inscrito en SAG listo para escriturar, agua con resolución sanitaria, medidor de agua instalado y red de grifos para bomberos, postación de luz instalada frente a su parcela, recolección de basura municipal, caminos amplios de 10 - 12 metros y contamos con un portón automatizado con cámaras de seguridad."
     },
     {
       "icono": "📍",
       "pregunta": "¿Cómo agendo visita a terreno o videollamada?",
-      "respuesta": "Coordinamos visita presencial en Champel (a 8 km de Río Bueno) o recorrido guiado por videollamada directo con nuestro equipo."
+      "respuesta": "Coordinamos visita presencial en Champel (a 8 km de Río Bueno) o recorrido guiado por videollamada directo con nuestro equipo desde nuestro número de whatsapp."
     }
   ],
   "contacto": {
