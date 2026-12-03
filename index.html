@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Horizontes Inmobiliaria • Vivir en la Naturaleza. Parcelas urbanizadas de 5.000 m² en Río Bueno y La Unión, Región de Los Ríos, autorizadas por el SAG, con rol propio y convenio hipotecario." />
+  <title>Horizontes Inmobiliaria | Vivir en la Naturaleza • Región de Los Ríos</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+  ═══════════════════════════════════════════ -->
+  <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel."
+     target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- ═══════════════════════════════════════════
+       1. HEADER / NAV
+  ═══════════════════════════════════════════ -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="#inicio" class="logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+            <circle cx="20" cy="20" r="19" fill="#2E6F40" stroke="rgba(255,255,255,0.35)" stroke-width="1.25"/>
+            <circle cx="20" cy="20" r="13.5" stroke="#FFFFFF" stroke-width="1.5"/>
+            <line x1="20" y1="33.5" x2="20" y2="9.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M20 26L13.5 19.5M20 26L26.5 19.5" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M20 20.5L14.5 15M20 20.5L25.5 15" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M20 15L16.2 11.2M20 15L23.8 11.2" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>HORIZONTES INMOBILIARIA</strong>
+          <small>VIVIR EN LA NATURALEZA</small>
+        </span>
+      </a>
+
+      <!-- Mobile burger -->
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Nav -->
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#masterplan-360">Masterplan 360°</a></li>
+          <li><a href="#prensa">Prensa &amp; FAQ</a></li>
+          <li><a href="#agendar">Agendar Visita</a></li>
+          <li>
+            <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel."
+               target="_blank" rel="noopener noreferrer" class="btn btn-gold">Cotizar Ahora</a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       2. HERO — FULL WIDTH IMMERSIVE
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="img/hero.jpg" alt="Parcelas urbanizadas en Champel, Río Bueno y La Unión — Horizontes Inmobiliaria" class="hero-img" fetchpriority="high" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="hero-tag">
+          <svg viewBox="0 0 16 16" fill="currentColor" width="14" height="14"><path d="M8 0C5.243 0 3 2.243 3 5c0 3.75 5 11 5 11s5-7.25 5-11c0-2.757-2.243-5-5-5zm0 7a2 2 0 110-4 2 2 0 010 4z"/></svg>
+          RÍO BUENO &nbsp;•&nbsp; LA UNIÓN &nbsp;•&nbsp; CUENCA DEL LAGO RANCO
+        </span>
+
+        <h1 class="hero-title">
+          Parcelas Urbanizadas en el Sur con <em>Convenio Hipotecario</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          Ecoparcelas agrícolas de <strong>5.000 m²</strong> autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-gold btn-lg hero-cta">
+            VER PROYECTOS DISPONIBLES &rarr;
+          </a>
+          <a href="#masterplan-360" class="btn btn-green btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <ellipse cx="12" cy="12" rx="10" ry="4"/>
+              <line x1="12" y1="2" x2="12" y2="22"/>
+            </svg>
+            Ver Masterplan 360°
+          </a>
+        </div>
+
+        <!-- Trust strip -->
+        <div class="hero-trust">
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            Autorizadas por el SAG
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            Convenio BancoEstado y BCI
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+            Luz, Agua Potable y Red Incendios
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-cue" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28">
+        <polyline points="6 9 12 15 18 9"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       3. PROJECTS & BACKING — CARDS
+  ═══════════════════════════════════════════ -->
+  <section class="solutions" id="proyectos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Región de Los Ríos • Circuito Lago Ranco</span>
+        <h2 class="section-title">Proyectos y Respaldo en La Región de Los Ríos</h2>
+        <p class="section-subtitle">
+          Ubicación estratégica a 8 km de Río Bueno y 35 km del aeropuerto de Osorno, dentro del Circuito Lago Ranco.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Card 1 — Jardines de Champel & Alto Champel -->
+        <article class="solution-card" data-aos>
+          <div class="card-img-wrap">
+            <img src="img/proyecto1.jpg" alt="Jardines de Champel y Alto Champel" loading="lazy" />
+            <div class="card-badge badge-gold">DESDE $32.000.000 • ENTREGA INMEDIATA</div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">🌿 Champel • Río Bueno / La Unión</span>
+            <h3 class="card-title">Jardines de Champel &amp; Alto Champel</h3>
+            <p class="card-desc">
+              Parcelación consolidada con luz instalada, agua potable con medidor (APR), caminos de 10-12 m, parque nativo de 9 ha y opciones con mirador al Río Bueno desde <strong>1.300 UF</strong>.
+            </p>
+            <ul class="card-features">
+              <li>✔ Luz instalada y agua potable con medidor (APR)</li>
+              <li>✔ Caminos de 10-12 m y parque nativo de 9 ha</li>
+              <li>✔ Opciones con mirador al Río Bueno desde 1.300 UF</li>
+            </ul>
+            <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel."
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Consultar por WhatsApp &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2 — Comunidad Consolidada -->
+        <article class="solution-card" data-aos>
+          <div class="card-img-wrap">
+            <img src="img/proyecto2.jpg" alt="Propietarios reales de Horizontes Inmobiliaria" class="img-top" loading="lazy" />
+            <div class="card-badge badge-green">COMUNIDAD CONSOLIDADA</div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">🏡 Propietarios Reales</span>
+            <h3 class="card-title">Nuestros Propietarios Ya Viven Aquí</h3>
+            <p class="card-desc">
+              Familias reales construyendo sus hogares con retiro semanal de desechos por la <strong>I. Municipalidad de La Unión</strong> y estudio de títulos aprobado por bancos.
+            </p>
+            <ul class="card-features">
+              <li>✔ Familias reales ya construyendo sus hogares</li>
+              <li>✔ Retiro semanal de desechos (I. Mun. de La Unión)</li>
+              <li>✔ Estudio de títulos aprobado por bancos</li>
+            </ul>
+            <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel."
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Consultar por WhatsApp &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3 — Asesoría Directa y Post-Venta Real -->
+        <article class="solution-card" data-aos>
+          <div class="card-img-wrap">
+            <img src="img/proyecto3.jpg" alt="Equipo Horizontes Inmobiliaria en Expo Terrenos Yapo.cl" loading="lazy" />
+            <div class="card-badge badge-amber">EXPO TERRENOS YAPO.CL</div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">🤝 Respaldo y Acompañamiento</span>
+            <h3 class="card-title">Asesoría Directa y Post-Venta Real</h3>
+            <p class="card-desc">
+              Presencia en <strong>Expo Terrenos Yapo.cl</strong> y sala de ventas permanente en Champel. Acompañamiento legal completo desde la reserva hasta tu escritura en mano.
+            </p>
+            <ul class="card-features">
+              <li>✔ Presencia destacada en Expo Terrenos Yapo.cl</li>
+              <li>✔ Sala de ventas permanente en Champel</li>
+              <li>✔ Acompañamiento legal hasta escritura en mano</li>
+            </ul>
+            <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel."
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Consultar por WhatsApp &rarr;
+            </a>
+          </div>
+        </article>
+
+      </div><!-- /cards-grid -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       4. MASTERPLAN 360° INTERACTIVO
+  ═══════════════════════════════════════════ -->
+  <section class="masterplan-section" id="masterplan-360">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">RECORRIDO VIRTUAL INTERACTIVO • 360°</span>
+        <h2 class="section-title">Explora Nuestros Proyectos en Vista 360°</h2>
+        <p class="section-subtitle">
+          Selecciona un proyecto para recorrer sus parcelas disponibles, caminos interiores, miradores y entorno natural en tiempo real.
+        </p>
+      </div>
+
+      <div class="masterplan-tabs" role="tablist" aria-label="Proyectos en Masterplan 360°">
+        <button
+          type="button"
+          class="masterplan-tab active"
+          role="tab"
+          aria-selected="true"
+          aria-controls="visor-360"
+          data-src="https://www.virtualplan360.cl/masterplan/jardines_champel/index.html"
+          data-title="Masterplan 360° — Jardines de Champel Etapa 1">
+          Jardines de Champel • Etapa 1
+        </button>
+        <button
+          type="button"
+          class="masterplan-tab"
+          role="tab"
+          aria-selected="false"
+          aria-controls="visor-360"
+          data-src="https://www.virtualplan360.cl/masterplan/jardines2/index.html"
+          data-title="Masterplan 360° — Jardines de Champel Etapa 2">
+          Jardines de Champel • Etapa 2
+        </button>
+        <button
+          type="button"
+          class="masterplan-tab"
+          role="tab"
+          aria-selected="false"
+          aria-controls="visor-360"
+          data-src="https://www.virtualplan360.cl/masterplan/achampel/index.html"
+          data-title="Masterplan 360° — Condominio Alto Champel">
+          Condominio Alto Champel
+        </button>
+      </div>
+
+      <div class="masterplan-viewer-wrap">
+        <iframe
+          id="visor-360"
+          src="https://www.virtualplan360.cl/masterplan/jardines_champel/index.html"
+          title="Masterplan 360° — Jardines de Champel Etapa 1"
+          width="100%"
+          height="540"
+          style="border: 1px solid #e5e7eb; border-radius: 12px;"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+
+      <div class="masterplan-actions">
+        <a
+          id="masterplan-fullscreen-btn"
+          href="https://www.virtualplan360.cl/masterplan/jardines_champel/index.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-green btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+            <polyline points="15 3 21 3 21 9"/>
+            <polyline points="9 21 3 21 3 15"/>
+            <line x1="21" y1="3" x2="14" y2="10"/>
+            <line x1="3" y1="21" x2="10" y2="14"/>
+          </svg>
+          Abrir recorrido en pantalla completa
+        </a>
+        <a
+          href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20el%20Masterplan%20360%20en%20su%20web%20y%20quiero%20consultar%20por%20una%20parcela%20disponible."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp-primary btn-lg">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar lote disponible por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       5. PRESS + FAQ — DIARIO LA HORA
+  ═══════════════════════════════════════════ -->
+  <section class="prensa-faq" id="prensa">
+    <div class="container prensa-inner">
+
+      <!-- Left: Full Press Image (no cropping) -->
+      <div class="press-col">
+        <div class="press-frame">
+          <img
+            src="img/prensa-lahora.jpg"
+            alt="Destacados en Diario La Hora — Berta Rivera, Horizontes Inmobiliaria"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <!-- Right: Press intro + FAQ -->
+      <div class="faq-col">
+        <span class="section-eyebrow">DESTACADOS EN PRENSA • DIARIO LA HORA</span>
+        <h2 class="section-title left">Liderazgo y Urbanización de Alto Estándar</h2>
+        <p class="press-intro">
+          Destacados por diario La Hora, Horizontes Inmobiliaria —liderada por Berta Rivera— se diferencia en el sur con proyectos urbanizados, seguros y conectados.
+        </p>
+
+        <div class="faq-list">
+
+          <details class="faq-item" open>
+            <summary>
+              <span class="faq-icon">🏦</span>
+              <span>¿Puedo comprar con crédito hipotecario?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>Sí, tenemos alianza con <strong>BancoEstado</strong> (Río Bueno y La Unión) y <strong>Banco BCI</strong>. Con ahorro desde <strong>$10.000.000</strong>, 1 año de antigüedad laboral y renta líquida sobre <strong>$1.500.000</strong>, accedes a dividendos referenciales desde <strong>$250.000</strong>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-icon">⚡</span>
+              <span>¿Qué incluye la urbanización de las parcelas?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>Rol propio inscrito en <strong>SAG</strong> listo para escriturar, luz instalada frente a cada parcela, agua potable con resolución sanitaria y red contra incendios operativa.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-icon">📍</span>
+              <span>¿Cómo agendo visita a terreno o videollamada?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>Coordinamos visita presencial en <strong>Champel</strong> (a 8 km de Río Bueno) o recorrido guiado por videollamada directo con nuestro equipo.</p>
+            </div>
+          </details>
+
+        </div><!-- /faq-list -->
+
+        <div class="faq-actions">
+          <a href="#agendar" class="btn btn-green btn-lg">
+            Agendar visita ahora &rarr;
+          </a>
+        </div>
+      </div><!-- /faq-col -->
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       5. CTA FINAL — AGENDA TU VISITA
+  ═══════════════════════════════════════════ -->
+  <section class="contact-cta" id="agendar">
+    <div class="container contact-inner">
+
+      <!-- Left: Contact info -->
+      <div class="contact-info">
+        <span class="section-eyebrow eyebrow-light">Contacto directo</span>
+        <h2 class="contact-title">¡AGENDA TU VISITA!</h2>
+        <p class="contact-subtitle">
+          Escríbenos directo y coordinamos visita presencial en Champel<br/>
+          o recorrido guiado por videollamada.
+        </p>
+
+        <ul class="contact-details">
+          <li>
+            <span class="contact-icon">📍</span>
+            <span>Champel, Río Bueno / La Unión, Región de Los Ríos, Chile</span>
+          </li>
+          <li>
+            <span class="contact-icon">📱</span>
+            <a href="tel:+56962969714">+56 9 6296 9714</a>
+          </li>
+          <li>
+            <span class="contact-icon">✉️</span>
+            <span>
+              <a href="mailto:altochampel@gmail.com">altochampel@gmail.com</a>
+              &nbsp;•&nbsp; @inmobiliariahorizontescl
+            </span>
+          </li>
+        </ul>
+
+        <div class="social-row">
+          <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel."
+             target="_blank" rel="noopener noreferrer" class="social-pill whatsapp-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp +56 9 6296 9714
+          </a>
+        </div>
+      </div><!-- /contact-info -->
+
+      <!-- Right: Quick Contact Card -->
+      <div class="contact-card">
+        <div class="contact-card-inner">
+          <div class="contact-card-header">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Consulta Rápida por WhatsApp
+          </div>
+
+          <div class="contact-card-body">
+            <label for="interes" class="form-label">¿En qué podemos asesorarte?</label>
+            <select id="interes" class="form-select">
+              <option value="Jardines%20de%20Champel">🌿 Jardines de Champel</option>
+              <option value="Alto%20Champel%20(Mirador%20al%20R%C3%ADo)">🏞️ Alto Champel (Mirador al Río)</option>
+              <option value="Evaluaci%C3%B3n%20Cr%C3%A9dito%20BancoEstado%20%2F%20BCI">🏦 Evaluación Crédito BancoEstado / BCI</option>
+              <option value="Agendar%20Visita%20o%20Videollamada">📅 Agendar Visita o Videollamada</option>
+            </select>
+
+            <label for="nombre-wa" class="form-label" style="margin-top:1rem;">Tu nombre (opcional)</label>
+            <input type="text" id="nombre-wa" class="form-input" placeholder="Ej: Juan González" />
+
+            <button type="button" class="btn btn-gold btn-lg btn-block" id="wa-send-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Enviar consulta directa por WhatsApp
+            </button>
+
+            <p class="form-note">
+              Atención directa con Berta Rivera y equipo —
+              <strong>sin bot ni espera</strong>.
+            </p>
+          </div>
+        </div>
+      </div><!-- /contact-card -->
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="logo footer-logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" width="38" height="38">
+            <circle cx="20" cy="20" r="19" fill="#2E6F40"/>
+            <circle cx="20" cy="20" r="13.5" stroke="#FFFFFF" stroke-width="1.5"/>
+            <line x1="20" y1="33.5" x2="20" y2="9.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M20 26L13.5 19.5M20 26L26.5 19.5" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M20 20.5L14.5 15M20 20.5L25.5 15" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M20 15L16.2 11.2M20 15L23.8 11.2" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>HORIZONTES INMOBILIARIA</strong>
+          <small>VIVIR EN LA NATURALEZA</small>
+        </span>
+      </a>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#inicio">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#masterplan-360">Masterplan 360°</a>
+        <a href="#prensa">Prensa &amp; FAQ</a>
+        <a href="#agendar">Agendar Visita</a>
+        <a href="https://wa.me/56962969714?text=Hola%20Berta,%20vi%20la%20p%C3%A1gina%20web%20de%20Horizontes%20Inmobiliaria%20y%20quiero%20asesor%C3%ADa%20sobre%20las%20parcelas%20en%20Champel." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </nav>
+
+      <p class="footer-copy">
+        &copy; 2026 Horizontes Inmobiliaria &mdash; Champel, Río Bueno / La Unión, Región de Los Ríos, Chile
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
