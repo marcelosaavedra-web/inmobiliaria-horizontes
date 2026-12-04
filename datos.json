@@ -1,9 +1,21 @@
 {
   "hero": {
+    "eslogan": "VIVIR EN LA NATURALEZA CON LAS COMODIDADES DE LA CIUDAD",
     "etiqueta": "RÍO BUENO • CUENCA DEL LAGO RANCO",
     "titulo": "Parcelas urbanizadas a 8 km de Rio Bueno, Región de los Ríos",
     "subtitulo": "Parcelas con la mejor urbanización y relación precio calidad: APR privado con resolución sanitaria y generadores de respaldo para garantizar el suministro de agua, red eléctrica instalada, amplios caminos compactados, red de agua contra incendios operativa, portones automatizados con cámaras de seguridad. Proyectos consolidados con propietarios viviendo y créditos hipotecarios aprobados en todos los bancos. Convenio especial con Banco Estado.",
-    "imagen": "img/1ecbf80f-aaa9-4395-bc70-00404fe4fce7.jpeg"
+    "imagen": "img/1ecbf80f-aaa9-4395-bc70-00404fe4fce7.jpeg",
+    "beneficios": [
+      { "emoji": "💧", "texto": "Red de agua potable con Resolución Sanitaria." },
+      { "emoji": "⚡", "texto": "Poste de luz frente a tu parcela." },
+      { "emoji": "🚒", "texto": "Red de agua contra incendios OPERATIVA." },
+      { "emoji": "🔒", "texto": "Portones automatizados con cámaras de seguridad." },
+      { "emoji": "🚗", "texto": "Amplios caminos compactados." },
+      { "emoji": "🏡", "texto": "Terrenos tecnificados, que no se anegan." },
+      { "emoji": "🌲", "texto": "Reforestación de más de 20.000 árboles nativos." },
+      { "emoji": "🌿", "texto": "Parque Central." },
+      { "emoji": "🚛", "texto": "Retiro de basura municipal." }
+    ]
   },
   "proyectos": [
     {
@@ -71,6 +83,7 @@
     "direccion": "Champel, La Unión, Región de Los Ríos, Chile",
     "telefono": "+56 9 6296 9714",
     "email": "horizontes.gestion@gmail.com",
-    "instagram": "@inmobiliariahorizontescl"
+    "instagram": "@inmobiliariahorizontescl",
+    "footer_copy": "© 2026 Horizontes Inmobiliaria — Champel, La Unión, Región de Los Ríos, Chile"
   }
 }
