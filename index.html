@@ -546,6 +546,8 @@
           var cards = document.querySelectorAll('#proyectos .solution-card');
           data.proyectos.forEach(function(proj, i) {
             if (!cards[i]) return;
+            cards[i].style.opacity = '1';
+            cards[i].style.transform = 'none';
             var img = cards[i].querySelector('.card-img-wrap img');
             if (img && proj.imagen) img.src = proj.imagen;
             var badge = cards[i].querySelector('.card-badge');
