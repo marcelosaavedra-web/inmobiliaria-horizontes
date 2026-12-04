@@ -653,6 +653,49 @@
         }
       })
       .catch(function() {});
+      // 7. Menú Hamburguesa Móvil (Apertura y cierre garantizado)
+(function() {
+  var burgerBtn = document.getElementById('burger');
+  var navMenu = document.getElementById('main-nav');
+  if (!burgerBtn || !navMenu) return;
+
+  var newBurger = burgerBtn.cloneNode(true);
+  burgerBtn.parentNode.replaceChild(newBurger, burgerBtn);
+
+  newBurger.addEventListener('click', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    var abierto = navMenu.classList.toggle('open');
+    navMenu.classList.toggle('active', abierto);
+    newBurger.classList.toggle('open', abierto);
+    newBurger.classList.toggle('active', abierto);
+    newBurger.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    if (abierto) {
+      navMenu.style.display = 'block';
+      navMenu.style.opacity = '1';
+      navMenu.style.visibility = 'visible';
+      navMenu.style.transform = 'none';
+    } else {
+      navMenu.style.display = '';
+      navMenu.style.opacity = '';
+      navMenu.style.visibility = '';
+      navMenu.style.transform = '';
+    }
+  });
+
+  navMenu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      navMenu.classList.remove('open', 'active');
+      newBurger.classList.remove('open', 'active');
+      newBurger.setAttribute('aria-expanded', 'false');
+      navMenu.style.display = '';
+      navMenu.style.opacity = '';
+      navMenu.style.visibility = '';
+      navMenu.style.transform = '';
+    });
+  });
+})();
+
   </script>
 
 </body>
