@@ -6,15 +6,42 @@
     "subtitulo": "Parcelas con la mejor urbanización y relación precio calidad: APR privado con resolución sanitaria y generadores de respaldo para garantizar el suministro de agua, red eléctrica instalada, amplios caminos compactados, red de agua contra incendios operativa, portones automatizados con cámaras de seguridad. Proyectos consolidados con propietarios viviendo y créditos hipotecarios aprobados en todos los bancos. Convenio especial con Banco Estado.",
     "imagen": "img/1ecbf80f-aaa9-4395-bc70-00404fe4fce7.jpeg",
     "beneficios": [
-      { "emoji": "💧", "texto": "Red de agua potable con Resolución Sanitaria." },
-      { "emoji": "⚡", "texto": "Poste de luz frente a tu parcela." },
-      { "emoji": "🚒", "texto": "Red de agua contra incendios OPERATIVA." },
-      { "emoji": "🔒", "texto": "Portones automatizados con cámaras de seguridad." },
-      { "emoji": "🚗", "texto": "Amplios caminos compactados." },
-      { "emoji": "🏡", "texto": "Terrenos tecnificados, que no se anegan." },
-      { "emoji": "🌲", "texto": "Reforestación de más de 20.000 árboles nativos." },
-      { "emoji": "🌿", "texto": "Parque Central." },
-      { "emoji": "🚛", "texto": "Retiro de basura municipal." }
+      {
+        "emoji": "💧",
+        "texto": "Red de agua potable con Resolución Sanitaria."
+      },
+      {
+        "emoji": "⚡",
+        "texto": "Poste de luz frente a tu parcela."
+      },
+      {
+        "emoji": "🚒",
+        "texto": "Red de agua contra incendios OPERATIVA."
+      },
+      {
+        "emoji": "🔒",
+        "texto": "Portones automatizados con cámaras de seguridad."
+      },
+      {
+        "emoji": "🚗",
+        "texto": "Amplios caminos compactados."
+      },
+      {
+        "emoji": "🏡",
+        "texto": "Terrenos tecnificados, que no se anegan."
+      },
+      {
+        "emoji": "🌲",
+        "texto": "Reforestación de más de 20.000 árboles nativos."
+      },
+      {
+        "emoji": "🌿",
+        "texto": "Parque Central."
+      },
+      {
+        "emoji": "🚛",
+        "texto": "Retiro de basura municipal."
+      }
     ]
   },
   "proyectos": [
@@ -33,7 +60,7 @@
       "badge": "COMUNIDAD CONSOLIDADA",
       "categoria": "🏡 Familias viviendo en el proyecto",
       "titulo": "Nuestros Propietarios Ya Viven Aquí",
-      "descripcion": "Familias ya están viviendo en el proyecto, contamos con retroa el agua y entrega una copia de la resolución sanitaria a cada propietario, lo que facilita la regularización de la propiedad en el DOM.\nNo te limites a comprar un terreno sin urbanización o solo fijándote en el precio. \nSomos las Parcelas con la mejor urbanización y relación precio-calidad.\nTe esperamos!!",
+      "descripcion": "Familias ya están viviendo en el proyecto, contamos con certificación de agua potable y entregamos una copia de la resolución sanitaria a cada propietario, lo que facilita la regularización de la propiedad en el DOM.\nNo te limites a comprar un terreno sin urbanización o solo fijándote en el precio. \nSomos las Parcelas con la mejor urbanización y relación precio-calidad.\nTe esperamos!!",
       "ticket1": "Proyecto consolidado con familias ya viviendo",
       "ticket2": "Retiro municipal de basura ",
       "ticket3": "Mantención por un valor fijo de 1 UF"
@@ -51,13 +78,13 @@
   ],
   "masterplan": {
     "titulo": "Explora Nuestros Proyectos en Vista 360°",
-    "subtitulo": "Selecciona un proyecto para recorrer las parcelas disponibles, caminos interiores, las entradas y la zona del bosque central",
+    "subtitulo": "Selecciona un proyecto para recorrer las parcelas disponibles, caminos interiores, las entradas y la zona del bosque central o mirador al río, según el proyecto que elijas.",
     "url_etapa1": "https://www.virtualplan360.cl/masterplan/jardines_champel/index.html",
     "url_etapa2": "https://www.virtualplan360.cl/masterplan/jardines2/index.html",
     "url_alto_champel": "https://www.virtualplan360.cl/masterplan/achampel/index.html"
   },
   "prensa": {
-    "imagen": "img/Diario La Hora.png",
+    "imagen": "img/A8.jpeg",
     "etiqueta": "DESTACADOS EN PRENSA • DIARIO LA HORA",
     "titulo": "Liderazgo y Urbanización de Alto Estándar",
     "descripcion": "Destacados por diario La Hora, Horizontes Inmobiliaria —liderada por Berta Rivera— se diferencia en el sur con proyectos urbanizados, seguros y conectados."
@@ -76,7 +103,7 @@
     {
       "icono": "📍",
       "pregunta": "¿Cómo agendo visita a terreno o videollamada?",
-      "respuesta": "Coordinamos visita presencial en Champel (a 8 km de Río Bueno) o recorrido guiado por videollamada directo con nuestro equipo desde nuestro número de whatsapp."
+      "respuesta": "Coordinamos visita presencial en Champel (a 8 km de Río Bueno) o recorrido guiado por videollamada directo con nuestro equipo desde nuestro número de whatsapp. Agendamos de lunes a domingo previa coordinación"
     }
   ],
   "contacto": {
