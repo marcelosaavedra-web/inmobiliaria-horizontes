@@ -502,15 +502,19 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
     <script>
     fetch('datos.json?v=' + Date.now())
       .then(function(res) { return res.ok ? res.json() : null; })
       .then(function(data) {
         if (!data) return;
 
-        // 1. Hero
+        // 1. Hero y Eslogan
         if (data.hero) {
+          if (data.hero.eslogan) {
+            document.querySelectorAll('.logo-text small').forEach(function(el) {
+              el.textContent = data.hero.eslogan;
+            });
+          }
           var heroImg = document.querySelector('.hero-img');
           if (heroImg && data.hero.imagen) heroImg.src = data.hero.imagen;
           var heroTag = document.querySelector('.hero-tag');
@@ -523,6 +527,18 @@
           if (heroTitle && data.hero.titulo) heroTitle.textContent = data.hero.titulo;
           var heroSub = document.querySelector('.hero-subtitle');
           if (heroSub && data.hero.subtitulo) heroSub.textContent = data.hero.subtitulo;
+
+          if (Array.isArray(data.hero.beneficios) && data.hero.beneficios.length > 0) {
+            var trustBox = document.querySelector('.hero-trust');
+            if (trustBox) {
+              trustBox.style.display = 'flex';
+              trustBox.style.flexWrap = 'wrap';
+              trustBox.style.gap = '10px 18px';
+              trustBox.innerHTML = data.hero.beneficios.map(function(b) {
+                return '<div class="trust-item" style="font-size:0.9rem;"><span style="font-size:1.1rem;margin-right:6px;">' + (b.emoji || '✔') + '</span>' + (b.texto || '') + '</div>';
+              }).join('');
+            }
+          }
         }
 
         // 2. Proyectos (3 Tarjetas + Tickets ✔)
@@ -593,6 +609,32 @@
             var bodyP = faqItems[i].querySelector('.faq-body p');
             if (bodyP && faq.respuesta) bodyP.textContent = faq.respuesta;
           });
+        }
+
+        // 6. Contacto y Footer
+        if (data.contacto) {
+          var cItems = document.querySelectorAll('#agendar .contact-details li');
+          if (cItems[0] && data.contacto.direccion) {
+            var s0 = cItems[0].querySelectorAll('span')[1];
+            if (s0) s0.textContent = data.contacto.direccion;
+          }
+          if (cItems[1] && data.contacto.telefono) {
+            var a1 = cItems[1].querySelector('a');
+            if (a1) {
+              a1.textContent = data.contacto.telefono;
+              a1.href = 'tel:' + data.contacto.telefono.replace(/\s+/g, '');
+            }
+          }
+          if (cItems[2] && data.contacto.email) {
+            var s2 = cItems[2].querySelectorAll('span')[1];
+            if (s2) {
+              s2.innerHTML = '<a href="mailto:' + data.contacto.email + '">' + data.contacto.email + '</a> &nbsp;•&nbsp; ' + (data.contacto.instagram || '@inmobiliariahorizontescl');
+            }
+          }
+          var fCopy = document.querySelector('.footer-copy');
+          if (fCopy && data.contacto.footer_copy) {
+            fCopy.textContent = data.contacto.footer_copy;
+          }
         }
       })
       .catch(function() {});
