@@ -9,9 +9,12 @@ content:
     path: datos.json
     fields:
       - name: hero
-        label: 1. Portada Principal (Inicio)
+        label: 1. Portada Principal y Barra Superior
         type: object
         fields:
+          - name: eslogan
+            label: Eslogan debajo del Logo (Header y Footer)
+            type: string
           - name: etiqueta
             label: Etiqueta Superior
             type: string
@@ -24,6 +27,17 @@ content:
           - name: imagen
             label: Foto de Portada
             type: image
+          - name: beneficios
+            label: Ítems con Emoji en la Franja de Portada (Puedes agregar o quitar)
+            type: object
+            list: true
+            fields:
+              - name: emoji
+                label: Emoji / Ícono
+                type: string
+              - name: texto
+                label: Texto del Beneficio
+                type: string
 
       - name: proyectos
         label: 2. Tarjetas de Proyectos (Fotos, Textos y Listado con Check ✔)
@@ -108,7 +122,7 @@ content:
             type: text
 
       - name: contacto
-        label: 6. Datos de Contacto
+        label: 6. Datos de Contacto y Footer
         type: object
         fields:
           - name: direccion
@@ -122,4 +136,7 @@ content:
             type: string
           - name: instagram
             label: Usuario Instagram
+            type: string
+          - name: footer_copy
+            label: Texto Legal del Pie de Página (Footer)
             type: string
