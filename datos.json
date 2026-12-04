@@ -2,12 +2,12 @@
   "hero": {
     "etiqueta": "RÍO BUENO • CUENCA DEL LAGO RANCO",
     "titulo": "Parcelas Urbanizadas en la Región de los Ríos con Convenio Hipotecario",
-    "subtitulo": "Ecoparcelas agrícolas de 5.000 m² autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.",
-    "imagen": "img/hero.jpg"
+    "subtitulo": "Ecoparcelas de 5.000 m² autorizadas por el SAG, con rol propio listas para escriturar, luz, agua potable con resolución sanitaria y red contra incendios.",
+    "imagen": "img/1ecbf80f-aaa9-4395-bc70-00404fe4fce7.jpeg"
   },
   "proyectos": [
     {
-      "imagen": "img/proyecto1.jpg",
+      "imagen": "img/IMG_1549.JPEG",
       "badge": "DESDE $36.000.000 • ENTREGA INMEDIATA",
       "categoria": "🌿 Champel • 8km de Río Bueno",
       "titulo": "Jardines de Champel & Alto Champel",
@@ -19,15 +19,15 @@
     {
       "imagen": "img/proyecto2.jpg",
       "badge": "COMUNIDAD CONSOLIDADA",
-      "categoria": "🏡 Propietarios Reales",
+      "categoria": "🏡 Familias viviendo en el proyecto",
       "titulo": "Nuestros Propietarios Ya Viven Aquí",
-      "descripcion": "Familias reales construyendo sus hogares con retiro semanal de desechos por la I. Municipalidad de La Unión y estudio de títulos aprobado por bancos.",
+      "descripcion": "Familias ya están viviendo en el proyecto, regularizando\nNo te limites a comprar un terreno sin urbanización o solo fijándote en el precio. \nSomos las Parcelas con la mejor urbanización y relación precio-calidad.\nTe esperamos!!",
       "ticket1": "Proyecto consolidado con familias ya viviendo",
       "ticket2": "Retiro municipal de basura ",
-      "ticket3": "Estudio de títulos aprobado por bancos"
+      "ticket3": "Mantención por un valor fijo de 1 UF"
     },
     {
-      "imagen": "img/proyecto3.jpg",
+      "imagen": "img/IMG_1555.JPEG",
       "badge": "GESTIÓN HIPOTECARIA",
       "categoria": "🤝 Convenio con BancoEstado",
       "titulo": "Asesoría Directa y Acompañamiento Post-Venta ",
@@ -39,13 +39,13 @@
   ],
   "masterplan": {
     "titulo": "Explora Nuestros Proyectos en Vista 360°",
-    "subtitulo": "Selecciona un proyecto para recorrer sus parcelas disponibles, caminos interiores, miradores y entorno natural en tiempo real.",
+    "subtitulo": "Selecciona un proyecto para recorrer las parcelas disponibles, caminos interiores, las entradas y la zona del bosque central",
     "url_etapa1": "https://www.virtualplan360.cl/masterplan/jardines_champel/index.html",
     "url_etapa2": "https://www.virtualplan360.cl/masterplan/jardines2/index.html",
     "url_alto_champel": "https://www.virtualplan360.cl/masterplan/achampel/index.html"
   },
   "prensa": {
-    "imagen": "img/prensa-lahora.jpg",
+    "imagen": "img/Diario La Hora.png",
     "etiqueta": "DESTACADOS EN PRENSA • DIARIO LA HORA",
     "titulo": "Liderazgo y Urbanización de Alto Estándar",
     "descripcion": "Destacados por diario La Hora, Horizontes Inmobiliaria —liderada por Berta Rivera— se diferencia en el sur con proyectos urbanizados, seguros y conectados."
@@ -70,7 +70,7 @@
   "contacto": {
     "direccion": "Champel, Río Bueno / La Unión, Región de Los Ríos, Chile",
     "telefono": "+56 9 6296 9714",
-    "email": "altochampel@gmail.com",
+    "email": "horizontes.gestion@gmail.com",
     "instagram": "@inmobiliariahorizontescl"
   }
 }
