@@ -686,6 +686,39 @@
     });
   });
 })();
+  // Controlador de pestañas Masterplan 360°
+  (function() {
+    var tabs = document.querySelectorAll('.masterplan-tab');
+    var visor = document.getElementById('visor-360');
+    var btnFull = document.getElementById('masterplan-fullscreen-btn');
+
+    if (!tabs.length || !visor) return;
+
+    tabs.forEach(function(tab) {
+      tab.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        tabs.forEach(function(t) {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+
+        this.classList.add('active');
+        this.setAttribute('aria-selected', 'true');
+
+        var nuevaUrl = this.getAttribute('data-src');
+        var nuevoTitulo = this.getAttribute('data-title');
+
+        if (nuevaUrl) {
+          visor.src = nuevaUrl;
+          if (btnFull) btnFull.href = nuevaUrl;
+        }
+        if (nuevoTitulo) {
+          visor.title = nuevoTitulo;
+        }
+      });
+    });
+  })();
 
   </script>
 
